@@ -313,8 +313,8 @@ This repository is a comprehensive list of AI/ML & Data Science jobs for college
 ### Other
 
 <!-- TABLE_START -->
-| Company | Position | Location | Posting | Age |
-|---|---|---|---|---|
+| Company | Position | Location | Posting | Age | Applied? |
+|---|---|---|---|---| --- |
 | <a href="https://www.beumergroup.com"><strong>BEUMER Group</strong></a> | AI Development Intern | Somerset, NJ | <a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739-ai-development-intern?oga=true"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 1d |
 | <a href="https://www.capitaltg.com"><strong>Capital Technology Group</strong></a> | Summer Internship - Data Engineering and Data Science | Silver Spring, MD | <a href="https://boards.greenhouse.io/capitaltg/jobs/5307074007?gh_jid=5307074007"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 1d |
 | <a href="https://www.carpentertechnology.com"><strong>Carpenter Technology</strong></a> | Business Continuity Data Analyst & Reporting Intern | Reading, PA | <a href="https://cartech.wd5.myworkdayjobs.com/en-US/ctcexternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047"><img src="https://i.imgur.com/JpkfjIq.png" alt="Apply" width="70"/></a> | 1d |
